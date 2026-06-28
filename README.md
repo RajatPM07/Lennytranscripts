@@ -1,3 +1,7 @@
+> Processing scripts used to prepare the transcript corpus that powers
+> [LennyLive](https://github.com/RajatPM07/LennyLive). See that repo for
+> the full build.
+
 # Lenny's Podcast Transcripts Archive
 
 A comprehensive archive of transcripts from [Lenny's Podcast](https://www.youtube.com/@LennysPodcast), organized for easy use with AI coding assistants and language models.
